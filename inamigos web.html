@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>InAmigos Foundation NGO Awareness</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Arial, sans-serif;
+background:#f4f7fb;
+color:#333;
+line-height:1.6;
+}
+
+/* HEADER */
+
+header{
+background:
+linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url('https://images.unsplash.com/photo-1529390079861-591de354faf5?q=80&w=1400&auto=format&fit=crop');
+background-size:cover;
+background-position:center;
+color:white;
+text-align:center;
+padding:150px 20px;
+}
+
+header h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+header p{
+font-size:24px;
+}
+
+/* NAVBAR */
+
+nav{
+background:white;
+padding:18px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav a{
+text-decoration:none;
+color:#0077cc;
+margin:0 18px;
+font-size:18px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#00b894;
+}
+
+/* SECTIONS */
+
+section{
+padding:70px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:40px;
+margin-bottom:40px;
+color:#0077cc;
+}
+
+/* ABOUT */
+
+.about-container{
+display:flex;
+flex-wrap:wrap;
+align-items:center;
+gap:40px;
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.about-text{
+flex:1;
+}
+
+.about-text p{
+font-size:18px;
+text-align:justify;
+}
+
+.about-image{
+flex:1;
+}
+
+.about-image img{
+width:100%;
+border-radius:20px;
+}
+
+/* PROJECTS */
+
+.projects-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.project-card{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.project-card:hover{
+transform:translateY(-10px);
+}
+
+.project-card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.project-content{
+padding:25px;
+}
+
+.project-content h3{
+color:#0077cc;
+margin-bottom:15px;
+}
+
+/* IMPACT */
+
+.impact{
+background:linear-gradient(to right,#0077cc,#00b894);
+color:white;
+text-align:center;
+padding:60px;
+border-radius:20px;
+}
+
+.impact h2{
+margin-bottom:15px;
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:20px;
+transition:0.3s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* CTA */
+
+.cta{
+background:white;
+padding:60px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.cta h2{
+color:#0077cc;
+margin-bottom:20px;
+}
+
+.cta p{
+font-size:20px;
+margin-bottom:30px;
+}
+
+.btn{
+background:#00b894;
+color:white;
+border:none;
+padding:15px 35px;
+font-size:18px;
+border-radius:50px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#0077cc;
+}
+
+/* POPUP FORM */
+
+.popup{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.7);
+z-index:9999;
+}
+
+.popup-content{
+background:white;
+width:90%;
+max-width:500px;
+margin:70px auto;
+padding:30px;
+border-radius:20px;
+position:relative;
+}
+
+.popup-content h2{
+text-align:center;
+margin-bottom:20px;
+color:#0077cc;
+}
+
+.popup-content input,
+.popup-content textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+.close{
+position:absolute;
+top:10px;
+right:15px;
+font-size:30px;
+cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:40px;
+}
+
+footer h3{
+margin-bottom:15px;
+color:#00b894;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+header h1{
+font-size:40px;
+}
+
+header p{
+font-size:18px;
+}
+
+.section-title{
+font-size:30px;
+}
+
+nav a{
+display:block;
+margin:10px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>InAmigos Foundation</h1>
+<p>Together We Can Build a Better Society</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#impact">Impact</a>
+<a href="#gallery">Gallery</a>
+<a href="#join">Join Us</a>
+</nav>
+
+<section id="about">
+
+<h2 class="section-title">About Our NGO</h2>
+
+<div class="about-container">
+
+<div class="about-text">
+
+<p>
+InAmigos Foundation is dedicated to education, women empowerment,
+youth development, social awareness campaigns and community welfare.
+Our goal is to create positive social impact through volunteering,
+awareness and sustainable development activities.
+</p>
+
+</div>
+
+<div class="about-image">
+
+<img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=1200&auto=format&fit=crop">
+
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="section-title">Our Ongoing Projects</h2>
+
+<div class="projects-container">
+
+<div class="project-card">
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=1200&auto=format&fit=crop">
+<div class="project-content">
+<h3>Education Support</h3>
+<p>Providing educational awareness and learning opportunities.</p>
+</div>
+</div>
+
+<div class="project-card">
+<img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1200&auto=format&fit=crop">
+<div class="project-content">
+<h3>Women Empowerment</h3>
+<p>Leadership, skill development and empowerment programs.</p>
+</div>
+</div>
+
+<div class="project-card">
+<img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=1200&auto=format&fit=crop">
+<div class="project-content">
+<h3>Social Awareness</h3>
+<p>Campaigns related to health, education and environment.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="impact">
+
+<div class="impact">
+
+<h2>Our Social Impact</h2>
+
+<p>
+Helping communities through education, awareness,
+volunteering and empowerment initiatives.
+</p>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<h2 class="section-title">Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?q=80&w=1200&auto=format&fit=crop">
+
+<img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?q=80&w=1200&auto=format&fit=crop">
+
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop">
+
+<img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?q=80&w=1200&auto=format&fit=crop">
+
+</div>
+
+</section>
+
+<section id="join">
+
+<div class="cta">
+
+<h2>Become a Volunteer</h2>
+
+<p>
+Join our mission and help create positive change in society.
+</p>
+
+<button class="btn" onclick="openForm()">
+Join Us
+</button>
+
+</div>
+
+</section>
+
+<!-- POPUP FORM -->
+
+<div id="contactForm" class="popup">
+
+<div class="popup-content">
+
+<span class="close" onclick="closeForm()">&times;</span>
+
+<h2>Volunteer Registration</h2>
+
+<form>
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<textarea rows="5" placeholder="Your Message"></textarea>
+
+<button type="submit" class="btn">
+Submit
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+<footer>
+
+<h3>Contact Us</h3>
+
+<p>Email: info@inamigosfoundation.org</p>
+
+<p>Phone: +91 9876543210</p>
+
+<p>Address: Andhra Pradesh, India</p>
+
+<p>Instagram: @inamigosfoundation</p>
+
+<br>
+
+<p>© 2026 InAmigos Foundation | NGO Awareness Webpage</p>
+
+</footer>
+
+<script>
+
+function openForm(){
+document.getElementById("contactForm").style.display="block";
+}
+
+function closeForm(){
+document.getElementById("contactForm").style.display="none";
+}
+
+</script>
+
+</body>
+</html>
